@@ -1,16 +1,17 @@
-## Hi there 👋
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/identity/hero-dark-mobile.svg">
+  <source media="(max-width: 600px)" srcset="./assets/identity/hero-light-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/identity/hero-dark-desktop.svg">
+  <img src="./assets/identity/hero-light-desktop.svg" width="840" alt="Juan Canavati — Building intelligent systems. Co-founder &amp; CTO, Enthropy.">
+</picture>
 
-<!--
-**Canavati/Canavati** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build autonomous agents and the infrastructure that makes them useful: context, memory, and reliable execution. My interest is in how intelligence becomes part of the way people and organizations work.
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<a href="https://enthropy.ai">
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/identity/enthropy-dark-mobile.svg">
+  <source media="(max-width: 600px)" srcset="./assets/identity/enthropy-light-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/identity/enthropy-dark-desktop.svg">
+  <img src="./assets/identity/enthropy-light-desktop.svg" width="840" alt="Enthropy — AI for the way companies operate. Measure, build and adopt. Visit enthropy.ai.">
+</picture>
+</a>
